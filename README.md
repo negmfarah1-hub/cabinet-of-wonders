@@ -6,3 +6,4 @@ Personal discovery playground. `index.html` is the whole app (built, single file
 - Rebuild: `node src/build.cjs` (needs `npm i quran-json` for verse text; paths at the top of build.cjs).
 - Engines (activity types): quiz, explore, case, escape, story, order, clues, riddle, write, stroop, memory, planets, map, stars. Add a new type in `ENG` in `src/app.js`.
 - Install as a phone app with offline support: host this folder on any static HTTPS host (e.g. GitHub Pages). `manifest.webmanifest` + `sw.js` make it installable.
+<!-- Pages -->
